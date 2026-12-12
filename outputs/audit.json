@@ -1,0 +1,61 @@
+{
+  "train_shape": [
+    307511,
+    122
+  ],
+  "unlabelled_shape": [
+    48744,
+    121
+  ],
+  "dictionary_shape": [
+    219,
+    5
+  ],
+  "splits": {
+    "train": {
+      "n": 215257,
+      "positives": 17377
+    },
+    "validation": {
+      "n": 46127,
+      "positives": 3724
+    },
+    "test": {
+      "n": 46127,
+      "positives": 3724
+    }
+  },
+  "target_counts": {
+    "0": 282686,
+    "1": 24825
+  },
+  "duplicates": 0,
+  "sentinel": 55374,
+  "xna_gender": 4,
+  "outliers": {
+    "AMT_INCOME_TOTAL": {
+      "q1": 112500.0,
+      "q3": 202500.0,
+      "p99": 472500.0,
+      "upper_iqr": 337500.0,
+      "above_upper": 9856,
+      "max": 117000000.0
+    },
+    "AMT_CREDIT": {
+      "q1": 270000.0,
+      "q3": 808650.0,
+      "p99": 1853332.2000000027,
+      "upper_iqr": 1616625.0,
+      "above_upper": 4612,
+      "max": 4050000.0
+    }
+  },
+  "sha256": {
+    "application_test.csv": "a36161331d839150a67b6216d4de066f543a3b01a34061507d40e76612e0dec8",
+    "application_train.csv": "52e96b895b1112e1c853f670e58372719c8441c5ed1c57ac2f7fad559d784f5f",
+    "HomeCredit_columns_description.csv": "eef7665398228a80f7367c9258220c5fbe1038f3f54094244f354d54e2d4fb03"
+  },
+  "dropped_columns": [],
+  "encoded_features": 88,
+  "candidate_features": 41
+}

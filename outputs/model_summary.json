@@ -1,0 +1,9 @@
+{
+  "winner": "LightGBM",
+  "best_logistic": "Lasso logistic",
+  "ridge_C": 1.0,
+  "lasso_zeros": 46,
+  "coefficient_count": 88,
+  "weak_l2_norm": 1.6485031052485917,
+  "ridge_l2_norm": 1.6479234643217435
+}

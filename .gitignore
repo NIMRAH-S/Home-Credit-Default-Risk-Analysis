@@ -1,0 +1,13 @@
+data/raw/
+!data/cleaned/
+!data/cleaned/*.csv.gz
+!data/cleaned/README.md
+outputs/best_model.joblib
+outputs/heldout_predictions.csv
+outputs/unlabelled_predictions.csv
+outputs/split_manifest.csv
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+*.pyc
+.DS_Store
